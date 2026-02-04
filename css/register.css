@@ -1,0 +1,20 @@
+body {
+      background-color: #f1f4f9;
+    }
+    .register-container {
+      max-width: 500px;
+      margin: 60px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0px 0px 20px rgba(0,0,0,0.1);
+    }
+
+     .newtech{
+        justify-items: center;
+        margin-left: 40%;
+    }
+
+    .logo{
+        margin-left: 1rem;
+    }

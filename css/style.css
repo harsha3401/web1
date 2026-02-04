@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap");
+
+*,
+::after,
+::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.logo {
+  width: 4rem;
+  padding-right: 1rem;
+}
+
+.pimage {
+  width: 80px;
+  height: 45px;
+  padding-left: 2rem;
+  margin-right: 1rem;
+}
+
+.carousel-caption {
+  bottom: 60%;
+  transform: translate(20, 50%);
+}
+
+.carousel-caption h5 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+}
+
+.abc {
+  width: 100%;
+  height: 95vh;
+}
+
+.signup {
+  color: brown;
+}
+
+.buy {
+  width: 5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about {
+  margin-left: 50vh;
+  justify-content: center;
+}
+
+.dis {
+  color: white;
+  height: 50vh;
+  justify-items: center;
+}
+
+.buy {
+  padding-left: 4rem;
+}
+
+.cart {
+  height: 38px;
+  margin-left: 3rem;
+}
+
+.popup {
+  transition: all 0.8s ease;
+}
+
+.popup:hover {
+  transform: scale(1.2);
+}
+
+.products{
+  margin-top: 5rem ;
+}
+
+.about {
+  width: 50%;
+  height: 50vh;
+}
+
+.gif {
+  margin-left: 1rem;
+}
+
+@media (min-width: 992px) {
+  .carousel-caption h5 {
+    font-size: 4rem;
+  }
+}
